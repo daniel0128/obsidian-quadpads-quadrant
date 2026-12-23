@@ -1,0 +1,9 @@
+{
+  "id": "quadpads-quadrant",
+  "name": "QuadPads Quadrant",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "A quadrant board for your vault that sorts projects by urgency and importance with drag and drop. Use it in the sidebar or inline in a note, with configurable folders and frontmatter fields.",
+  "author": "daniel0128",
+  "isDesktopOnly": true
+}
